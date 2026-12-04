@@ -7,8 +7,8 @@ Re3ya (CareNest), Home Nursing & Physiotherapy Platform
 [2-3 sentences about the idea and the problem it solves]
 
 ## Team Members
-- [Name 1]
-- [Name 2]
+- Ibrahim Ahmed Ibrahim Elhawy
+- 
 
 ## Work Plan
 [Phases / timeline of the work]
@@ -22,8 +22,8 @@ Re3ya (CareNest), Home Nursing & Physiotherapy Platform
 - [KPI 1]
 - [KPI 2]
 
-## Instructor
-[Instructor name]
+## Instruct
+Noura Farage 
 
 ## Project Files
 - Project Description: [Project_Description.pdf](Project_Description.pdf)
