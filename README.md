@@ -8,7 +8,10 @@ Re3ya (CareNest), Home Nursing & Physiotherapy Platform
 
 ## Team Members
 - Ibrahim Ahmed Ibrahim Elhawy
-- 
+- Mohamed Emad Mohamed Hamada
+- Osama Ayman Shaaban Atwa
+- Sohail Yasser Shaaban Mohamed
+- Fatma Alaa El Din Rabie Ibrahim
 
 ## Work Plan
 [Phases / timeline of the work]
