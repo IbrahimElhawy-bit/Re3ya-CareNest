@@ -1,1 +1,32 @@
-# IbrahimAlhawy
+# Re3ya (CareNest)
+
+## Project Name
+Re3ya (CareNest), Home Nursing & Physiotherapy Platform
+
+## Project Idea
+[2-3 sentences about the idea and the problem it solves]
+
+## Team Members
+- [Name 1]
+- [Name 2]
+
+## Work Plan
+[Phases / timeline of the work]
+
+## Roles & Responsibilities
+| Member | Role |
+|--------|------|
+| [Name] | [Role] |
+
+## KPIs
+- [KPI 1]
+- [KPI 2]
+
+## Instructor
+[Instructor name]
+
+## Project Files
+- Project Description: [Project_Description.pdf](Project_Description.pdf)
+- Team Members: [Team_Members.pdf](Team_Members.pdf)
+- Final Project: [Google Drive / Canva link]
+- Facebook Page: https://www.facebook.com/profile.php?id=61595733112207
