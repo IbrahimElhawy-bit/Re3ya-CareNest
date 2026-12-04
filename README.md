@@ -30,3 +30,4 @@ Re3ya (CareNest), Home Nursing & Physiotherapy Platform
 - Team Members: [Team_Members.pdf](Team_Members.pdf)
 - Final Project: [Google Drive / Canva link]
 - Facebook Page: https://www.facebook.com/profile.php?id=61595733112207
+- Final Project(Marketing Plan):[CareNest_Marketing_Plan_Final.pdf](CareNest_Marketing_Plan_Final.pdf).
