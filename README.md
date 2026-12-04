@@ -22,7 +22,7 @@ Re3ya (CareNest), Home Nursing & Physiotherapy Platform
 - [KPI 1]
 - [KPI 2]
 
-## Instruct
+## Instructor
 Noura Farage 
 
 ## Project Files
