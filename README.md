@@ -64,7 +64,7 @@ Objectives (SMART 5S): monthly completed bookings +30% compared with the first m
 ## Project Files
 - [Strategy & Marketing Plan (PDF)](CareNest_Marketing_Plan_Final.pdf)
 - [Final Presentation (PDF)](Re3ya_Final_Presentation.pdf)
-- Final Presentation (interactive, live): [link to be added after enabling GitHub Pages]
+- Final Presentation (interactive, live): https://ibrahimelhawy-bit.github.io/Re3ya-CareNest/
 - [Project Description](Project_Description.pdf)
 - [Team Members](Team_Members.pdf)
 - Google Drive folder: [https://drive.google.com/drive/folders/1hVb82vMXYKq_VlLo_e9DdgL4GK5OJ9H6?usp=drive_link]
