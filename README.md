@@ -59,7 +59,7 @@ Most important at launch: cost per completed booking and the share of requests f
 Objectives (SMART 5S): monthly completed bookings +30% compared with the first month after launch; customer satisfaction (CSAT) of at least 95%; reply to case-assessment requests within 15 minutes. Sizzle (+20% positive reviews and doctor referrals) and Save (-15% customer acquisition cost) are proposed targets pending team approval.
 
 ## Instructor
-[instructor name]
+[Noura Farage]
 
 ## Project Files
 - [Strategy & Marketing Plan (PDF)](CareNest_Marketing_Plan_Final.pdf)
