@@ -38,11 +38,11 @@ After day 30: review performance and expand to more areas according to capacity 
 
 | Member | Role |
 |--------|------|
-| Ibrahim Ahmed Ibrahim Al-Hawy | [role] |
-| Mohamed Emad Mohamed Hamada | [role] |
-| Osama Ayman Shaban Atwa | [role] |
-| Fatma Alaa Eldin Rabie Ibrahim | [role] |
-| Suhail Yasser Shaban Mohamed | [role] |
+| Ibrahim Ahmed Ibrahim Al-Hawy | Project Model (market research, vision & mission, business model canvas, revenue scenarios) |
+| Mohamed Emad Mohamed Hamada | Objectives & KPIs (SMART 5S objectives, KPIs and metrics) |
+| Osama Ayman Shaban Atwa | Objectives & KPIs (SMART 5S objectives, KPIs and metrics) |
+| Fatma Alaa Eldin Rabie Ibrahim | Strategy (segmentation, targeting, positioning, USP, buyer personas)|
+| Suhail Yasser Shaban Mohamed | Tactics (services, pricing, promotion, marketing budget, 30-day launch plan) |
 
 ## KPIs
 | Area | Indicators |
