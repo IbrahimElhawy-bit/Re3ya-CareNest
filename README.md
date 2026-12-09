@@ -40,7 +40,7 @@ After day 30: review performance and expand to more areas according to capacity 
 |--------|------|
 | Ibrahim Ahmed Ibrahim Al-Hawy | Project Model (market research, vision & mission, business model canvas, revenue scenarios) |
 | Mohamed Emad Mohamed Hamada | Objectives & KPIs (SMART 5S objectives, KPIs and metrics) |
-| Osama Ayman Shaban Atwa | Objectives & KPIs (SMART 5S objectives, KPIs and metrics) |
+| Osama Ayman Shaban Atwa | Situation Analysis (PEST, SWOT & TOWS, customer and competitor analysis, 7Ps & 7Cs) |
 | Fatma Alaa Eldin Rabie Ibrahim | Strategy (segmentation, targeting, positioning, USP, buyer personas)|
 | Suhail Yasser Shaban Mohamed | Tactics (services, pricing, promotion, marketing budget, 30-day launch plan) |
 
