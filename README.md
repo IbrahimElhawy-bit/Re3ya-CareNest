@@ -56,7 +56,7 @@ After day 30: review performance and expand to more areas according to capacity 
 
 Most important at launch: cost per completed booking and the share of requests fulfilled in each governorate.
 
-Objectives (SMART 5S): monthly completed bookings +30% compared with the first month after launch; customer satisfaction (CSAT) of at least 95%; reply to case-assessment requests within 15 minutes. Sizzle (+20% positive reviews and doctor referrals) and Save (-15% customer acquisition cost) are proposed targets pending team approval.
+Objectives (SMART 5S): monthly completed bookings +30% compared with the first month after launch; customer satisfaction (CSAT) of at least 95%; reply to case-assessment requests within 15 minutes. Sizzle (+20% positive reviews and doctor referrals) and Save (-15% customer acquisition cost) are the agreed targets..
 
 ## Instructor
  Noura Farage
