@@ -68,4 +68,5 @@ Objectives (SMART 5S): monthly completed bookings +30% compared with the first m
 - [Project Description](Project_Description.pdf)
 - [Team Members](Team_Members.pdf)
 - Google Drive folder: https://drive.google.com/drive/folders/1hVb82vMXYKq_VlLo_e9DdgL4GK5OJ9H6?usp=drive_link
+- Project Introduction / Demo Video: [Watch the video on Google Drive](https://drive.google.com/file/d/1z5myXNSVoAEQt7R5a9jtmjZIBNDqLSUt/view?usp=sharing)
 - Facebook page: https://www.facebook.com/profile.php?id=61595733112207
